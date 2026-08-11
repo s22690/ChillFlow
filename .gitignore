@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pepk
+
+# Large game assets / logs (optional safeguards)
+*.log
